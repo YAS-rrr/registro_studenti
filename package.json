@@ -15,14 +15,17 @@
   },
   "license": "ISC",
   "author": "ouldib yassin",
-  "type": "commonjs",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "server": "node index.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "mysql2": "^3.24.6"
   },
-  "devDependencies": {}
+  "allowScripts": {
+    "sqlite3@6.0.1": true
+  }
 }
